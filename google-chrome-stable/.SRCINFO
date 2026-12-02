@@ -1,6 +1,6 @@
 pkgbase = google-chrome-stable
 	pkgdesc = Google Chrome Stable with independently maintained package updates
-	pkgver = 158.0.8127.88
+	pkgver = 158.0.8127.107
 	pkgrel = 1
 	url = https://www.google.com/chrome/
 	arch = x86_64
@@ -21,7 +21,7 @@ pkgbase = google-chrome-stable
 	conflicts = google-chrome
 	options = !emptydirs
 	options = !strip
-	source = https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_amd64.deb
-	sha256sums = a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b
+	source = https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.107-1_amd64.deb
+	sha256sums = fad824640cf22c30d0107952e4fa725da307e249e3401ffce67106e9229d6c78
 
 pkgname = google-chrome-stable
